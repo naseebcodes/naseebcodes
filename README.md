@@ -34,6 +34,7 @@ I am passionate about creating modern, responsive, and user-friendly web applica
 ### 🎵 Spotify Clone
 
 A responsive Spotify-inspired music website built using HTML and CSS with a modern and clean user interface.
+🔗 Live Demo: https://naseebcodes.github.io/Calculator-Design/
 
 ### 🧮 Calculator Design
 
